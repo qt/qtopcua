@@ -43,7 +43,7 @@ set(qml_resource_files
     "main.qml"
 )
 
-qt6_add_resources(waterpump-qmlcpp "qml"
+qt_add_resources(waterpump-qmlcpp "qml"
     PREFIX
         "/"
     FILES
